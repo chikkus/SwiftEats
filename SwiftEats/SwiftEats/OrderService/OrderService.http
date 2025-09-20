@@ -1,0 +1,25 @@
+@OrderService_HostAddress = http://localhost:5068
+
+GET {{OrderService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{OrderService_HostAddress}}/api/orders
+Content-Type: application/json
+Idempotency-Key: test-key-123
+
+{
+  "IdempotencyKey": "test-key-123",
+  "CustomerId": 67890,
+  "Items": [
+    { "ItemId": 1, "Quantity": 2 },
+    { "ItemId": 2, "Quantity": 1 }
+  ],
+  "DeliveryAddress": "123 Main St, City",
+  "ContactPhone": "+1234567890",
+  "PaymentMethod": "Credit Card",
+  "SpecialInstructions": "Leave at the door"
+}
+
+###

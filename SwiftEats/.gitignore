@@ -1,0 +1,124 @@
+# ---- Core build output ----
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / VS Code
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# OS metadata
+[Dd]esktop.ini
+[Tt]humbs.db
+*.DS_Store
+
+# Logs & diagnostics
+*.log
+logs/
+*.svclog
+TestResult*/
+[Mm]igrations/ # (Include only if you intentionally want to exclude EF Core migrations; comment this line if migrations needed)
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+# Package restore info
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Dotnet tools
+.dotnet-tools/
+
+# Build artifacts / publish
+[Pp]ublish/
+[Tt]emp/
+[Ll]aunchSettings.json
+
+# Coverage / analysis
+coverage/
+*.coverage
+*.coveragexml
+.vscode/.coverage
+
+# Caches
+**/node_modules/
+.npm/
+.yarn/
+.cache/
+
+# Secrets / local configs
+**/appsettings.Development.json
+**/appsettings.Local.json
+*.secret.json
+secrets.json
+
+# Docker / compose overrides
+**/docker-compose.override.yml
+
+# Generated code (uncomment if using source generators output dirs)
+# Generated/
+
+# TFS / Azure
+$tf/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# StyleCop
+StyleCopReport.xml
+
+# Others
+*.pidb
+*.scc
+*.ilk
+*.pdb
+*.obj
+*.iobj
+*.pch
+*.ipch
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# SQL local dbs
+*.mdf
+*.ldf
+
+# Backup & archives
+*.bak
+*.orig
+*.tmp
+*.swp
+*.zip
+*.tar.gz
+
+# Rider system
+.idea/
+
+# VS Code settings (allow project-specific settings except extensions recommendations)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Ensure solution & project files ARE tracked
+!*.sln
+!*.csproj
+!*.props
+!*.targets
+
+# Allow production appsettings
+!**/appsettings.json
+
+# End of .gitignore
